@@ -16,7 +16,7 @@ function ColorList() {
 
   return (
     <ul>
-      {/* TODO: use map() here */}
+      {colors.map((c) =><li>{c}</li>)}
     </ul>
   );
 }

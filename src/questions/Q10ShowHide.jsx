@@ -13,11 +13,16 @@ import { useState } from "react";
 
 function ShowHide() {
   // TODO: create the isVisible state here
+  const [isVisible,setIsVisible] = useState(false);
+  function handleShow(){
+    setIsVisible(prev=>!prev);
+  }
 
   return (
     <div>
-      <button>Show</button>
-      {/* TODO: show the secret only when isVisible is true */}
+      <button onClick={handleShow}>{isVisible==true?"Hide":"Show"}</button>
+      {isVisible==true?<p>The secret is: React is fun! 🎉</p>:""}
+    
     </div>
   );
 }

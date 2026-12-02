@@ -1,8 +1,8 @@
 // Q5. Conditions  (Topic: JSX)
 //
 // TASK:
-// Show "Pass ✅" if marks is 35 or more.
-// Otherwise show "Fail ❌".
+// Show "Pass condition ? "this" : "that"" if marks is 35 or more.
+// Otherwise show "Fail condition ? "this" : "that"".
 //
 // Change marks to 20 and then 80 to test both answers.
 //
@@ -14,7 +14,8 @@ function PassFail() {
   return (
     <div>
       <p>Marks: {marks}</p>
-      {/* TODO: show Pass or Fail here */}
+      {marks>=35 ? <h2>"Pass"</h2> : <h2>"Fail"</h2>}
+      
     </div>
   );
 }

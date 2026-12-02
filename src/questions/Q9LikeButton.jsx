@@ -10,12 +10,15 @@
 import { useState } from "react";
 
 function LikeButton() {
-  // TODO: create the likes state here
+  const [likes,setLikes] = useState(0);
+  function handleClick(){
+    setLikes(likes+1);
+  }
 
   return (
     <div>
-      <p>Likes: ?</p>
-      <button>👍</button>
+      <p>Likes: {likes}</p>
+      <button onClick={handleClick}>👍</button>
     </div>
   );
 }

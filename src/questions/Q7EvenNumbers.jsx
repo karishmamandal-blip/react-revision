@@ -11,12 +11,12 @@
 function EvenNumbers() {
   const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
-  // TODO: make a new array with only even numbers
-  // const evenNumbers = ...
+  const evenNumbers = numbers.filter((n)=> n%2==0)
 
   return (
     <ul>
-      {/* TODO: show evenNumbers with map() */}
+     
+      {evenNumbers.map((e) =><li>{e}</li>)}
     </ul>
   );
 }
