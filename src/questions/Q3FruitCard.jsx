@@ -12,13 +12,19 @@
 
 function FruitCard(props) {
   // TODO: use props.name and props.price
-  return <p>Not done yet</p>;
+  return <p>
+    {props.name} costs ₹ {props.price}
+  </p>;
 }
 
 function FruitShop() {
   return (
     <div>
-      {/* TODO: add 3 FruitCards here */}
+      <FruitCard name="Apple" price={50} />
+      <FruitCard name="Banana" price={20}/>
+      <FruitCard name="Mango" price={80}/>
+
+      
       <FruitCard />
     </div>
   );

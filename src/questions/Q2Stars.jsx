@@ -8,10 +8,22 @@
 
 // TODO: write the Star component here
 // function Star() { ... }
+function Star(){
+    
+  return(
+    <span>⭐</span>
+  )
+}
 
 function StarRating() {
   // TODO: use <Star /> 5 times inside the <div>
-  return <div>Not done yet</div>;
+  return <div>
+    <Star/>
+    <Star/>
+    <Star/>
+    <Star/>
+    <Star/>
+     </div>;
 }
 
 export default StarRating;

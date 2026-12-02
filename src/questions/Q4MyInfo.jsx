@@ -16,8 +16,10 @@ function MyInfo() {
 
   return (
     <div>
-      {/* TODO: show the 3 lines here */}
-      <p>Not done yet</p>
+      {}
+      <p>My name is {name}</p>
+      <p>I live in {city}</p>
+      <p>Next year I will be {age+1}</p>
     </div>
   );
 }

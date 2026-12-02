@@ -10,8 +10,14 @@
 
 function AlertButton() {
   // TODO: write handleClick here
+  function handleClick(){
+      alert("Button clicked!")
 
-  return <button>Click me</button>;
+  }
+
+
+  return <button onClick={handleClick}   
+       >Click me</button>;
 }
 
 export default AlertButton;

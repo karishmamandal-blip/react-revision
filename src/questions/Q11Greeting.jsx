@@ -13,11 +13,15 @@ import { useState } from "react";
 
 function Greeting() {
   // TODO: create the name state here
+  const[starts,setStarts] = useState ("");
+  function  handleChange(text){
+    setStarts(text);
+  }
 
   return (
     <div>
-      <input placeholder="Type your name" />
-      {/* TODO: show the greeting here */}
+      <input placeholder="Type your name" onChange={((e)=>handleChange(e.target.value))} />
+      <p>Hello,{starts}!</p>
     </div>
   );
 }

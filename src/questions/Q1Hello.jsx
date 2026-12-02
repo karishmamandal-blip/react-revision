@@ -7,7 +7,7 @@
 
 function Hello() {
   // TODO: change the line below
-  return <p>Not done yet</p>;
+  return <h2>Hello, React!</h2>;
 }
 
 export default Hello;
